@@ -7,6 +7,7 @@ category: "Drug Safety"
 discipline: "Life Sciences"
 status: "live"
 url: "https://agi.alignment.id/p/pds/"
+repo: "https://github.com/AIignment/pds"
 tags:
   - agihome/program
   - agihome/discipline/life
