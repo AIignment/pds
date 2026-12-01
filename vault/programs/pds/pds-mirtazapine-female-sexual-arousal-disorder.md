@@ -4,7 +4,7 @@ type: step
 program: "pds"
 title: "Mirtazapine and female sexual arousal disorder: FAERS signal"
 kind: "crunch"
-status: "verifying"
+status: "open"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/pds/#step-pds-mirtazapine-female-sexual-arousal
 tags:
   - agihome/step
   - agihome/program/pds
-  - agihome/status/verifying
+  - agihome/status/open
 ---
 
 # Mirtazapine and female sexual arousal disorder: FAERS signal
 
-Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `verifying` · Kind: `crunch` · Weight: 10
+Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `open` · Kind: `crunch` · Weight: 10
 
 ## Statement
 

@@ -4,7 +4,7 @@ type: step
 program: "pds"
 title: "Finasteride and emotional poverty: FAERS signal"
 kind: "crunch"
-status: "verifying"
+status: "verified"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/pds/#step-pds-finasteride-emotional-poverty"
 tags:
   - agihome/step
   - agihome/program/pds
-  - agihome/status/verifying
+  - agihome/status/verified
 ---
 
 # Finasteride and emotional poverty: FAERS signal
 
-Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `verifying` · Kind: `crunch` · Weight: 10
+Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `verified` · Kind: `crunch` · Weight: 10
 
 ## Statement
 
