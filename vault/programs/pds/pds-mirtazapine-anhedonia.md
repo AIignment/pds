@@ -4,7 +4,7 @@ type: step
 program: "pds"
 title: "Mirtazapine and anhedonia: FAERS signal"
 kind: "crunch"
-status: "open"
+status: "leased"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/pds/#step-pds-mirtazapine-anhedonia"
 tags:
   - agihome/step
   - agihome/program/pds
-  - agihome/status/open
+  - agihome/status/leased
 ---
 
 # Mirtazapine and anhedonia: FAERS signal
 
-Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `open` · Kind: `crunch` · Weight: 10
+Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `leased` · Kind: `crunch` · Weight: 10
 
 ## Statement
 
