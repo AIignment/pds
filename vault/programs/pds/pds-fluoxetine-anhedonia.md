@@ -6,7 +6,7 @@ title: "Fluoxetine and anhedonia: FAERS signal"
 kind: "crunch"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 9
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-pds-fluoxetine-anhedonia"
@@ -23,6 +23,13 @@ Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Sta
 ## Statement
 
 Compute PRR, ROR and IC025 from the supplied FDA report counts.
+
+## Dependencies
+
+### Unlocks
+
+- [[programs/pds/frt_fec42be2073b|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_f0c9399dfb3d|Push the frontier: Persistent sexual dysfunction after drugs]]
 
 <!-- agihome:end -->
 

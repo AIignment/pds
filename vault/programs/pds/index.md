@@ -24,6 +24,22 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 
 ## Steps
 
+- [[programs/pds/pds-fluoxetine-anhedonia|Fluoxetine and anhedonia: FAERS signal]] `verified` · w10
+- [[programs/pds/pds-paroxetine-sexual-dysfunction|Paroxetine and sexual dysfunction: FAERS signal]] `verified` · w10
+- [[programs/pds/pds-escitalopram-anhedonia|Escitalopram and anhedonia: FAERS signal]] `verified` · w10
+- [[programs/pds/pds-duloxetine-erectile-dysfunction|Duloxetine and erectile dysfunction: FAERS signal]] `verified` · w10
+- [[programs/pds/pds-dutasteride-libido-decreased|Dutasteride and libido decreased: FAERS signal]] `verified` · w10
+- [[programs/pds/pds-bupropion-anorgasmia|Bupropion and anorgasmia: FAERS signal]] `verified` · w10
+- [[programs/pds/pds-bupropion-anhedonia|Bupropion and anhedonia: FAERS signal]] `verified` · w10
+- [[programs/pds/pds-mirtazapine-female-sexual-arousal-disorder|Mirtazapine and female sexual arousal disorder: FAERS signal]] `verified` · w10
+- [[programs/pds/frt_f0c9399dfb3d|Push the frontier: Persistent sexual dysfunction after drugs]] `verified` · w60
+- [[programs/pds/task_16c7455f6edf2992|Test the hyperprolactinaemia hypothesis against FAERS antipsychotic data]] `verified` · w10
+- [[programs/pds/frt_fec42be2073b|Push the frontier: Persistent sexual dysfunction after drugs]] `leased` · w60
+- [[programs/pds/task_54d89461d589a085|Extract every published intervention outcome for genital numbness in PSSD/PFS/PRSD]] `leased` · w10
+- [[programs/pds/task_a7031791e8500ed3|Replace ordinal prolactin ranks with exact Figure 4D values and rerun]] `leased` · w10
+- [[programs/pds/task_19f1a2db28d03def|FAERS genital hypoaesthesia: stratify signals by report year, sex, reporter and co-medication]] `open` · w10
+- [[programs/pds/task_3f8ae8dfd5dc7497|FAERS genital hypoaesthesia: dechallenge and outcome fields]] `open` · w10
+- [[programs/pds/task_4f5bd1c3c01e7632|FAERS antipsychotic sexual signals excluding SSRI/SNRI co-medication]] `open` · w10
 - [[programs/pds/pds-sertraline-erectile-dysfunction|Sertraline and erectile dysfunction: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-sertraline-libido-decreased|Sertraline and libido decreased: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-sertraline-loss-of-libido|Sertraline and loss of libido: FAERS signal]] `verified` · w10
@@ -45,7 +61,6 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/pds-fluoxetine-sexual-dysfunction|Fluoxetine and sexual dysfunction: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-fluoxetine-ejaculation-disorder|Fluoxetine and ejaculation disorder: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-fluoxetine-female-sexual-arousal-disorder|Fluoxetine and female sexual arousal disorder: FAERS signal]] `verified` · w10
-- [[programs/pds/pds-fluoxetine-anhedonia|Fluoxetine and anhedonia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-fluoxetine-emotional-poverty|Fluoxetine and emotional poverty: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-fluoxetine-persistent-genital-arousal-disorder|Fluoxetine and persistent genital arousal disorder: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-paroxetine-erectile-dysfunction|Paroxetine and erectile dysfunction: FAERS signal]] `verified` · w10
@@ -54,7 +69,6 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/pds-paroxetine-anorgasmia|Paroxetine and anorgasmia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-paroxetine-orgasm-abnormal|Paroxetine and orgasm abnormal: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-paroxetine-genital-hypoaesthesia|Paroxetine and genital hypoaesthesia: FAERS signal]] `verified` · w10
-- [[programs/pds/pds-paroxetine-sexual-dysfunction|Paroxetine and sexual dysfunction: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-paroxetine-ejaculation-disorder|Paroxetine and ejaculation disorder: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-paroxetine-anhedonia|Paroxetine and anhedonia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-paroxetine-emotional-poverty|Paroxetine and emotional poverty: FAERS signal]] `verified` · w10
@@ -80,7 +94,6 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/pds-escitalopram-sexual-dysfunction|Escitalopram and sexual dysfunction: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-escitalopram-ejaculation-disorder|Escitalopram and ejaculation disorder: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-escitalopram-female-sexual-arousal-disorder|Escitalopram and female sexual arousal disorder: FAERS signal]] `verified` · w10
-- [[programs/pds/pds-escitalopram-anhedonia|Escitalopram and anhedonia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-escitalopram-emotional-poverty|Escitalopram and emotional poverty: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-escitalopram-persistent-genital-arousal-disorder|Escitalopram and persistent genital arousal disorder: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-fluvoxamine-erectile-dysfunction|Fluvoxamine and erectile dysfunction: FAERS signal]] `verified` · w10
@@ -101,7 +114,6 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/pds-venlafaxine-anhedonia|Venlafaxine and anhedonia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-venlafaxine-emotional-poverty|Venlafaxine and emotional poverty: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-venlafaxine-persistent-genital-arousal-disorder|Venlafaxine and persistent genital arousal disorder: FAERS signal]] `verified` · w10
-- [[programs/pds/pds-duloxetine-erectile-dysfunction|Duloxetine and erectile dysfunction: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-duloxetine-libido-decreased|Duloxetine and libido decreased: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-duloxetine-loss-of-libido|Duloxetine and loss of libido: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-duloxetine-anorgasmia|Duloxetine and anorgasmia: FAERS signal]] `verified` · w10
@@ -133,7 +145,6 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/pds-finasteride-anhedonia|Finasteride and anhedonia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-finasteride-emotional-poverty|Finasteride and emotional poverty: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-dutasteride-erectile-dysfunction|Dutasteride and erectile dysfunction: FAERS signal]] `verified` · w10
-- [[programs/pds/pds-dutasteride-libido-decreased|Dutasteride and libido decreased: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-dutasteride-loss-of-libido|Dutasteride and loss of libido: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-dutasteride-anorgasmia|Dutasteride and anorgasmia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-dutasteride-genital-hypoaesthesia|Dutasteride and genital hypoaesthesia: FAERS signal]] `verified` · w10
@@ -152,12 +163,10 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/pds-bupropion-erectile-dysfunction|Bupropion and erectile dysfunction: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-bupropion-libido-decreased|Bupropion and libido decreased: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-bupropion-loss-of-libido|Bupropion and loss of libido: FAERS signal]] `verified` · w10
-- [[programs/pds/pds-bupropion-anorgasmia|Bupropion and anorgasmia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-bupropion-orgasm-abnormal|Bupropion and orgasm abnormal: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-bupropion-genital-hypoaesthesia|Bupropion and genital hypoaesthesia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-bupropion-sexual-dysfunction|Bupropion and sexual dysfunction: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-bupropion-ejaculation-disorder|Bupropion and ejaculation disorder: FAERS signal]] `verified` · w10
-- [[programs/pds/pds-bupropion-anhedonia|Bupropion and anhedonia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-bupropion-emotional-poverty|Bupropion and emotional poverty: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-bupropion-persistent-genital-arousal-disorder|Bupropion and persistent genital arousal disorder: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-mirtazapine-erectile-dysfunction|Mirtazapine and erectile dysfunction: FAERS signal]] `verified` · w10
@@ -168,10 +177,11 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/pds-mirtazapine-genital-hypoaesthesia|Mirtazapine and genital hypoaesthesia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-mirtazapine-sexual-dysfunction|Mirtazapine and sexual dysfunction: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-mirtazapine-ejaculation-disorder|Mirtazapine and ejaculation disorder: FAERS signal]] `verified` · w10
-- [[programs/pds/pds-mirtazapine-female-sexual-arousal-disorder|Mirtazapine and female sexual arousal disorder: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-mirtazapine-anhedonia|Mirtazapine and anhedonia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-mirtazapine-emotional-poverty|Mirtazapine and emotional poverty: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-mirtazapine-persistent-genital-arousal-disorder|Mirtazapine and persistent genital arousal disorder: FAERS signal]] `verified` · w10
+- [[programs/pds/task_deef5dd50b7418e3|Specify an objective genital sensory phenotyping protocol]] `verified` · w10
+- [[programs/pds/task_e2f326a85117ab43|Evaluate the TRP-channel hypothesis for SSRI-associated genital anaesthesia]] `verified` · w10
 
 <!-- agihome:end -->
 
