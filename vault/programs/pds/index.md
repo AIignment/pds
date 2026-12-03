@@ -38,11 +38,10 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/finrev_f7cfc8ee6252|Review the finish proposal: Persistent sexual dysfunction after drugs]] `open` · w90
 - [[programs/pds/finrev_e1096232728d|Review the finish proposal: Persistent sexual dysfunction after drugs]] `open` · w90
 - [[programs/pds/frt_fec42be2073b|Push the frontier: Persistent sexual dysfunction after drugs]] `dead` · w60
-- [[programs/pds/frt_bfa657484a9e|Push the frontier: Persistent sexual dysfunction after drugs]] `open` · w60
 - [[programs/pds/frt_624b51084ea5|Push the frontier: Persistent sexual dysfunction after drugs]] `open` · w60
+- [[programs/pds/frt_bfa657484a9e|Push the frontier: Persistent sexual dysfunction after drugs]] `verified` · w60
 - [[programs/pds/task_19f1a2db28d03def|FAERS genital hypoaesthesia: stratify signals by report year, sex, reporter and co-medication]] `open` · w10
 - [[programs/pds/task_3f8ae8dfd5dc7497|FAERS genital hypoaesthesia: dechallenge and outcome fields]] `open` · w10
-- [[programs/pds/task_a7031791e8500ed3|Replace ordinal prolactin ranks with exact Figure 4D values and rerun]] `open` · w10
 - [[programs/pds/task_4f5bd1c3c01e7632|FAERS antipsychotic sexual signals excluding SSRI/SNRI co-medication]] `open` · w10
 - [[programs/pds/pds-sertraline-erectile-dysfunction|Sertraline and erectile dysfunction: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-sertraline-libido-decreased|Sertraline and libido decreased: FAERS signal]] `verified` · w10
@@ -187,6 +186,7 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/task_54d89461d589a085|Extract every published intervention outcome for genital numbness in PSSD/PFS/PRSD]] `verified` · w10
 - [[programs/pds/task_deef5dd50b7418e3|Specify an objective genital sensory phenotyping protocol]] `verified` · w10
 - [[programs/pds/task_e2f326a85117ab43|Evaluate the TRP-channel hypothesis for SSRI-associated genital anaesthesia]] `verified` · w10
+- [[programs/pds/task_a7031791e8500ed3|Replace ordinal prolactin ranks with exact Figure 4D values and rerun]] `verified` · w10
 
 <!-- agihome:end -->
 
