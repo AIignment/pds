@@ -6,7 +6,7 @@ title: "Push the frontier: Persistent sexual dysfunction after drugs"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 11
+downstream: 12
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-frt_f0c9399dfb3d"
@@ -42,12 +42,12 @@ Find a treatment that reverses persistent sexual dysfunction after drugs (PSSD, 
 - [[programs/pds/frt_fec42be2073b|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/task_19f1a2db28d03def|FAERS genital hypoaesthesia: stratify signals by report year, sex, reporter and co-medication]]
 - [[programs/pds/task_3f8ae8dfd5dc7497|FAERS genital hypoaesthesia: dechallenge and outcome fields]]
-- [[programs/pds/task_16c7455f6edf2992|Test the hyperprolactinaemia hypothesis against FAERS antipsychotic data]]
-- [[programs/pds/frt_624b51084ea5|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/task_54d89461d589a085|Extract every published intervention outcome for genital numbness in PSSD/PFS/PRSD]]
 - [[programs/pds/task_deef5dd50b7418e3|Specify an objective genital sensory phenotyping protocol]]
+- [[programs/pds/task_16c7455f6edf2992|Test the hyperprolactinaemia hypothesis against FAERS antipsychotic data]]
 - [[programs/pds/task_e2f326a85117ab43|Evaluate the TRP-channel hypothesis for SSRI-associated genital anaesthesia]]
 - [[programs/pds/frt_bfa657484a9e|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_624b51084ea5|Push the frontier: Persistent sexual dysfunction after drugs]]
 
 <!-- agihome:end -->
 

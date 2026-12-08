@@ -6,7 +6,7 @@ title: "Escitalopram and anhedonia: FAERS signal"
 kind: "crunch"
 status: "verified"
 weight: 10
-downstream: 12
+downstream: 13
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-pds-escitalopram-anhedonia"
