@@ -30,6 +30,11 @@ Identify patient registries, patient organisations and clinical sites in Spain a
 
 - [[programs/pds/frt_1874a2d708c8|Push the frontier: Persistent sexual dysfunction after drugs]]
 
+### Unlocks
+
+- [[programs/pds/frt_c65139ec043e|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_6edfb663f640|Push the frontier: Persistent sexual dysfunction after drugs]]
+
 <!-- agihome:end -->
 
 ## Notes
