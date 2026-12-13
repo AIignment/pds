@@ -33,6 +33,8 @@ For MedDRA PT GENITAL HYPOAESTHESIA, recompute PRR/ROR (Woolf 95% CI) from openF
 ### Unlocks
 
 - [[programs/pds/frt_4c321c88a5d6|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_0d80114235b2|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_6ad1da022e4a|Push the frontier: Persistent sexual dysfunction after drugs]]
 
 <!-- agihome:end -->
 

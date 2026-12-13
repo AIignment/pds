@@ -4,7 +4,7 @@ type: step
 program: "pds"
 title: "Power and endpoint sensitivity for a vortioxetine placebo-controlled PSSD trial"
 kind: "crunch"
-status: "leased"
+status: "verified"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/pds/#step-task_1388acd73bdca1a0"
 tags:
   - agihome/step
   - agihome/program/pds
-  - agihome/status/leased
+  - agihome/status/verified
 ---
 
 # Power and endpoint sensitivity for a vortioxetine placebo-controlled PSSD trial
 
-Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `leased` · Kind: `crunch` · Weight: 10
+Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `verified` · Kind: `crunch` · Weight: 10
 
 ## Statement
 
@@ -29,6 +29,11 @@ Using the design in the frontier note (vortioxetine versus placebo, 12 weeks, co
 ### Requires
 
 - [[programs/pds/frt_4c321c88a5d6|Push the frontier: Persistent sexual dysfunction after drugs]]
+
+### Unlocks
+
+- [[programs/pds/frt_0d80114235b2|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_6ad1da022e4a|Push the frontier: Persistent sexual dysfunction after drugs]]
 
 <!-- agihome:end -->
 
