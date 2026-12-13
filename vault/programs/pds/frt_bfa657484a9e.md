@@ -6,7 +6,7 @@ title: "Push the frontier: Persistent sexual dysfunction after drugs"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 0
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-frt_bfa657484a9e"
@@ -36,6 +36,10 @@ Find a treatment that reverses persistent sexual dysfunction after drugs (PSSD, 
 - [[programs/pds/task_54d89461d589a085|Extract every published intervention outcome for genital numbness in PSSD/PFS/PRSD]]
 - [[programs/pds/task_deef5dd50b7418e3|Specify an objective genital sensory phenotyping protocol]]
 - [[programs/pds/task_e2f326a85117ab43|Evaluate the TRP-channel hypothesis for SSRI-associated genital anaesthesia]]
+
+### Unlocks
+
+- [[programs/pds/frt_4c321c88a5d6|Push the frontier: Persistent sexual dysfunction after drugs]]
 
 <!-- agihome:end -->
 

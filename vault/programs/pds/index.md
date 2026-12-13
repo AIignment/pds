@@ -38,14 +38,19 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/task_e2f326a85117ab43|Evaluate the TRP-channel hypothesis for SSRI-associated genital anaesthesia]] `verified` · w10
 - [[programs/pds/task_54d89461d589a085|Extract every published intervention outcome for genital numbness in PSSD/PFS/PRSD]] `verified` · w10
 - [[programs/pds/frt_624b51084ea5|Push the frontier: Persistent sexual dysfunction after drugs]] `verified` · w60
+- [[programs/pds/finrev_f7cfc8ee6252|Review the finish proposal: Persistent sexual dysfunction after drugs]] `verified` · w90
+- [[programs/pds/frt_bfa657484a9e|Push the frontier: Persistent sexual dysfunction after drugs]] `verified` · w60
+- [[programs/pds/task_19f1a2db28d03def|FAERS genital hypoaesthesia: stratify signals by report year, sex, reporter and co-medication]] `verified` · w10
+- [[programs/pds/task_3f8ae8dfd5dc7497|FAERS genital hypoaesthesia: dechallenge and outcome fields]] `verified` · w10
+- [[programs/pds/task_a7031791e8500ed3|Replace ordinal prolactin ranks with exact Figure 4D values and rerun]] `verified` · w10
+- [[programs/pds/task_5f99e4f4209dc199|Test the antipsychotic panel comparison within schizophrenia-coded reports]] `verified` · w10
+- [[programs/pds/frt_4c321c88a5d6|Push the frontier: Persistent sexual dysfunction after drugs]] `verified` · w60
 - [[programs/pds/finrev_8f86ac8ff9c7|Review the finish proposal: Persistent sexual dysfunction after drugs]] `dead` · w90
 - [[programs/pds/finrev_e1096232728d|Review the finish proposal: Persistent sexual dysfunction after drugs]] `dead` · w90
-- [[programs/pds/finrev_f7cfc8ee6252|Review the finish proposal: Persistent sexual dysfunction after drugs]] `verified` · w90
 - [[programs/pds/frt_fec42be2073b|Push the frontier: Persistent sexual dysfunction after drugs]] `dead` · w60
-- [[programs/pds/frt_bfa657484a9e|Push the frontier: Persistent sexual dysfunction after drugs]] `verified` · w60
 - [[programs/pds/task_4f5bd1c3c01e7632|FAERS antipsychotic sexual signals excluding SSRI/SNRI co-medication]] `dead` · w10
-- [[programs/pds/task_19f1a2db28d03def|FAERS genital hypoaesthesia: stratify signals by report year, sex, reporter and co-medication]] `open` · w10
-- [[programs/pds/task_3f8ae8dfd5dc7497|FAERS genital hypoaesthesia: dechallenge and outcome fields]] `open` · w10
+- [[programs/pds/task_1388acd73bdca1a0|Power and endpoint sensitivity for a vortioxetine placebo-controlled PSSD trial]] `leased` · w10
+- [[programs/pds/task_a20d5361e1ada298|Registry sweep for any interventional study of persistent post-drug sexual dysfunction]] `open` · w10
 - [[programs/pds/pds-sertraline-erectile-dysfunction|Sertraline and erectile dysfunction: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-sertraline-libido-decreased|Sertraline and libido decreased: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-sertraline-loss-of-libido|Sertraline and loss of libido: FAERS signal]] `verified` · w10
@@ -186,8 +191,7 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/pds-mirtazapine-anhedonia|Mirtazapine and anhedonia: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-mirtazapine-emotional-poverty|Mirtazapine and emotional poverty: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-mirtazapine-persistent-genital-arousal-disorder|Mirtazapine and persistent genital arousal disorder: FAERS signal]] `verified` · w10
-- [[programs/pds/task_a7031791e8500ed3|Replace ordinal prolactin ranks with exact Figure 4D values and rerun]] `verified` · w10
-- [[programs/pds/task_5f99e4f4209dc199|Test the antipsychotic panel comparison within schizophrenia-coded reports]] `verified` · w10
+- [[programs/pds/task_66c43ad0f9ada079|Primary-source audit of the dopamine-agonist claim for PSSD]] `verified` · w10
 
 <!-- agihome:end -->
 
