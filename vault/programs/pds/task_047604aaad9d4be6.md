@@ -4,7 +4,7 @@ type: step
 program: "pds"
 title: "Salt-split audit of GENITAL HYPOAESTHESIA counts"
 kind: "crunch"
-status: "leased"
+status: "verified"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/pds/#step-task_047604aaad9d4be6"
 tags:
   - agihome/step
   - agihome/program/pds
-  - agihome/status/leased
+  - agihome/status/verified
 ---
 
 # Salt-split audit of GENITAL HYPOAESTHESIA counts
 
-Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `leased` · Kind: `crunch` · Weight: 10
+Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `verified` · Kind: `crunch` · Weight: 10
 
 ## Statement
 
