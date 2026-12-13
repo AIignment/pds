@@ -32,6 +32,7 @@ Using the design in the frontier note (vortioxetine versus placebo, 12 weeks, co
 
 ### Unlocks
 
+- [[programs/pds/frt_2c1c9f0a9eaa|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/frt_0d80114235b2|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/frt_6ad1da022e4a|Push the frontier: Persistent sexual dysfunction after drugs]]
 

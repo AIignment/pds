@@ -32,6 +32,7 @@ The 2026 review PMID 42430418 states that off-label dopamine agonists show preli
 
 ### Unlocks
 
+- [[programs/pds/frt_2c1c9f0a9eaa|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/frt_0d80114235b2|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/frt_6ad1da022e4a|Push the frontier: Persistent sexual dysfunction after drugs]]
 

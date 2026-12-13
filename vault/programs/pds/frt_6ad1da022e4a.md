@@ -37,6 +37,10 @@ Find a treatment that reverses persistent sexual dysfunction after drugs (PSSD, 
 - [[programs/pds/task_66c43ad0f9ada079|Primary-source audit of the dopamine-agonist claim for PSSD]]
 - [[programs/pds/task_a20d5361e1ada298|Registry sweep for any interventional study of persistent post-drug sexual dysfunction]]
 
+### Unlocks
+
+- [[programs/pds/frt_2c1c9f0a9eaa|Push the frontier: Persistent sexual dysfunction after drugs]]
+
 <!-- agihome:end -->
 
 ## Notes
