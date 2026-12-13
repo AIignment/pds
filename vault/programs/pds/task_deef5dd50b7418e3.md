@@ -6,7 +6,7 @@ title: "Specify an objective genital sensory phenotyping protocol"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 8
+downstream: 23
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-task_deef5dd50b7418e3"

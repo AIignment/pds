@@ -6,7 +6,7 @@ title: "Primary-source audit of the dopamine-agonist claim for PSSD"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 15
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-task_66c43ad0f9ada079"
@@ -32,9 +32,12 @@ The 2026 review PMID 42430418 states that off-label dopamine agonists show preli
 
 ### Unlocks
 
-- [[programs/pds/frt_2c1c9f0a9eaa|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/frt_0d80114235b2|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/frt_6ad1da022e4a|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_2c1c9f0a9eaa|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_c3c02320edbc|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_edd42b473fb2|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_37004c9febbc|Push the frontier: Persistent sexual dysfunction after drugs]]
 
 <!-- agihome:end -->
 

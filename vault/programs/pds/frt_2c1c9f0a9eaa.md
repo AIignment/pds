@@ -4,21 +4,21 @@ type: step
 program: "pds"
 title: "Push the frontier: Persistent sexual dysfunction after drugs"
 kind: "think"
-status: "open"
+status: "verified"
 weight: 60
-downstream: 0
+downstream: 12
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-frt_2c1c9f0a9eaa"
 tags:
   - agihome/step
   - agihome/program/pds
-  - agihome/status/open
+  - agihome/status/verified
 ---
 
 # Push the frontier: Persistent sexual dysfunction after drugs
 
-Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `open` · Kind: `think` · Weight: 60
+Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `verified` · Kind: `think` · Weight: 60
 
 ## Statement
 
@@ -36,6 +36,13 @@ Find a treatment that reverses persistent sexual dysfunction after drugs (PSSD, 
 - [[programs/pds/task_3f8ae8dfd5dc7497|FAERS genital hypoaesthesia: dechallenge and outcome fields]]
 - [[programs/pds/task_66c43ad0f9ada079|Primary-source audit of the dopamine-agonist claim for PSSD]]
 - [[programs/pds/task_a20d5361e1ada298|Registry sweep for any interventional study of persistent post-drug sexual dysfunction]]
+
+### Unlocks
+
+- [[programs/pds/frt_c3c02320edbc|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_edd42b473fb2|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_37004c9febbc|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_1874a2d708c8|Push the frontier: Persistent sexual dysfunction after drugs]]
 
 <!-- agihome:end -->
 

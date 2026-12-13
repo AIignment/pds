@@ -6,7 +6,7 @@ title: "Review the finish proposal: Persistent sexual dysfunction after drugs"
 kind: "think"
 status: "verified"
 weight: 90
-downstream: 4
+downstream: 19
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-finrev_f7cfc8ee6252"

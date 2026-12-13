@@ -6,7 +6,7 @@ title: "Power and endpoint sensitivity for a vortioxetine placebo-controlled PSS
 kind: "crunch"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 15
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-task_1388acd73bdca1a0"
@@ -32,9 +32,13 @@ Using the design in the frontier note (vortioxetine versus placebo, 12 weeks, co
 
 ### Unlocks
 
-- [[programs/pds/frt_2c1c9f0a9eaa|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/frt_0d80114235b2|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/frt_6ad1da022e4a|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_2c1c9f0a9eaa|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_c3c02320edbc|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_edd42b473fb2|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_37004c9febbc|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_1874a2d708c8|Push the frontier: Persistent sexual dysfunction after drugs]]
 
 <!-- agihome:end -->
 

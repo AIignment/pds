@@ -6,7 +6,7 @@ title: "FAERS genital hypoaesthesia: stratify signals by report year, sex, repor
 kind: "crunch"
 status: "verified"
 weight: 10
-downstream: 4
+downstream: 19
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-task_19f1a2db28d03def"
@@ -32,10 +32,11 @@ For MedDRA PT GENITAL HYPOAESTHESIA, recompute PRR/ROR (Woolf 95% CI) from openF
 
 ### Unlocks
 
-- [[programs/pds/frt_2c1c9f0a9eaa|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/frt_4c321c88a5d6|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/frt_0d80114235b2|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/frt_6ad1da022e4a|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_2c1c9f0a9eaa|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_c3c02320edbc|Push the frontier: Persistent sexual dysfunction after drugs]]
 
 <!-- agihome:end -->
 

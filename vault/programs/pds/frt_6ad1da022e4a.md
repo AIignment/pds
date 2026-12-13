@@ -6,7 +6,7 @@ title: "Push the frontier: Persistent sexual dysfunction after drugs"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 0
+downstream: 13
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-frt_6ad1da022e4a"
@@ -40,6 +40,10 @@ Find a treatment that reverses persistent sexual dysfunction after drugs (PSSD, 
 ### Unlocks
 
 - [[programs/pds/frt_2c1c9f0a9eaa|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_c3c02320edbc|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_edd42b473fb2|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_37004c9febbc|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_1874a2d708c8|Push the frontier: Persistent sexual dysfunction after drugs]]
 
 <!-- agihome:end -->
 
