@@ -37,6 +37,11 @@ Find a treatment that reverses persistent sexual dysfunction after drugs (PSSD, 
 - [[programs/pds/task_7a34e71a8f3f8325|Normative values for genital quantitative sensory testing]]
 - [[programs/pds/task_cf0144dad1574317|Dechallenge and rechallenge evidence across primary reports]]
 
+### Unlocks
+
+- [[programs/pds/frt_5ea382d6eacf|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_941ef00a7d4b|Push the frontier: Persistent sexual dysfunction after drugs]]
+
 <!-- agihome:end -->
 
 ## Notes
