@@ -37,6 +37,11 @@ Find a treatment that reverses persistent sexual dysfunction after drugs (PSSD, 
 - [[programs/pds/frt_fe5700f8a064|Push the frontier: Persistent sexual dysfunction after drugs]]
 - [[programs/pds/task_cf0144dad1574317|Dechallenge and rechallenge evidence across primary reports]]
 
+### Unlocks
+
+- [[programs/pds/frt_faa1dc38e295|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_f3604601cf34|Push the frontier: Persistent sexual dysfunction after drugs]]
+
 <!-- agihome:end -->
 
 ## Notes
