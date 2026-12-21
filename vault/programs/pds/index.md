@@ -57,9 +57,9 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/frt_1874a2d708c8|Push the frontier: Persistent sexual dysfunction after drugs]] `verified` · w60
 - [[programs/pds/finrev_8f86ac8ff9c7|Review the finish proposal: Persistent sexual dysfunction after drugs]] `dead` · w90
 - [[programs/pds/finrev_e1096232728d|Review the finish proposal: Persistent sexual dysfunction after drugs]] `dead` · w90
-- [[programs/pds/finrev_c4ff8026593d|Review the finish proposal: Persistent sexual dysfunction after drugs]] `leased` · w90
-- [[programs/pds/finrev_d10baf281bed|Review the finish proposal: Persistent sexual dysfunction after drugs]] `open` · w90
-- [[programs/pds/finrev_156f63aff7d6|Review the finish proposal: Persistent sexual dysfunction after drugs]] `open` · w90
+- [[programs/pds/finrev_d10baf281bed|Review the finish proposal: Persistent sexual dysfunction after drugs]] `dead` · w90
+- [[programs/pds/finrev_156f63aff7d6|Review the finish proposal: Persistent sexual dysfunction after drugs]] `dead` · w90
+- [[programs/pds/finrev_c4ff8026593d|Review the finish proposal: Persistent sexual dysfunction after drugs]] `verified` · w90
 - [[programs/pds/frt_fec42be2073b|Push the frontier: Persistent sexual dysfunction after drugs]] `dead` · w60
 - [[programs/pds/frt_3799c06d19c7|Push the frontier: Persistent sexual dysfunction after drugs]] `dead` · w60
 - [[programs/pds/frt_c65139ec043e|Push the frontier: Persistent sexual dysfunction after drugs]] `verified` · w60
