@@ -4,7 +4,7 @@ type: step
 program: "pds"
 title: "Review the finish proposal: Persistent sexual dysfunction after drugs"
 kind: "think"
-status: "open"
+status: "leased"
 weight: 90
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/pds/#step-finrev_c4ff8026593d"
 tags:
   - agihome/step
   - agihome/program/pds
-  - agihome/status/open
+  - agihome/status/leased
 ---
 
 # Review the finish proposal: Persistent sexual dysfunction after drugs
 
-Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `open` · Kind: `think` · Weight: 90
+Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `leased` · Kind: `think` · Weight: 90
 
 ## Statement
 
