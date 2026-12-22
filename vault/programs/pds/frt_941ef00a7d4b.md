@@ -6,7 +6,7 @@ title: "Push the frontier: Persistent sexual dysfunction after drugs"
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 0
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-frt_941ef00a7d4b"

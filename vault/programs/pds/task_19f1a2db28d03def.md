@@ -6,7 +6,7 @@ title: "FAERS genital hypoaesthesia: stratify signals by report year, sex, repor
 kind: "crunch"
 status: "verified"
 weight: 10
-downstream: 19
+downstream: 30
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-task_19f1a2db28d03def"

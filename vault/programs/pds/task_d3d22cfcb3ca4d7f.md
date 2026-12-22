@@ -6,7 +6,7 @@ title: "Feasibility scan for a vortioxetine trial in Spain/EU"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 11
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-task_d3d22cfcb3ca4d7f"

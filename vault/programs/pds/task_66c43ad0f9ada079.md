@@ -6,7 +6,7 @@ title: "Primary-source audit of the dopamine-agonist claim for PSSD"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 15
+downstream: 26
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-task_66c43ad0f9ada079"

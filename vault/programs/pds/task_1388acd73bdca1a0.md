@@ -6,7 +6,7 @@ title: "Power and endpoint sensitivity for a vortioxetine placebo-controlled PSS
 kind: "crunch"
 status: "verified"
 weight: 10
-downstream: 15
+downstream: 26
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-task_1388acd73bdca1a0"

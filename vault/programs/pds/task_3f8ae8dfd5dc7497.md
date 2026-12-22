@@ -6,7 +6,7 @@ title: "FAERS genital hypoaesthesia: dechallenge and outcome fields"
 kind: "crunch"
 status: "verified"
 weight: 10
-downstream: 19
+downstream: 30
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/pds/#step-task_3f8ae8dfd5dc7497"
