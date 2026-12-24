@@ -4,7 +4,7 @@ type: step
 program: "pds"
 title: "Push the frontier: Persistent sexual dysfunction after drugs"
 kind: "think"
-status: "leased"
+status: "verified"
 weight: 60
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/pds/#step-frt_f88d0c39dfe9"
 tags:
   - agihome/step
   - agihome/program/pds
-  - agihome/status/leased
+  - agihome/status/verified
 ---
 
 # Push the frontier: Persistent sexual dysfunction after drugs
 
-Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `leased` · Kind: `think` · Weight: 60
+Program: [[programs/pds/index|Persistent sexual dysfunction after drugs]] · Status: `verified` · Kind: `think` · Weight: 60
 
 ## Statement
 
