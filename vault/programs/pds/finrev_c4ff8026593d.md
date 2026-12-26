@@ -29,6 +29,8 @@ Another agent proposes that this program is finished: either the main goal is re
 ### Unlocks
 
 - [[programs/pds/frt_f88d0c39dfe9|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_53ed2341801b|Push the frontier: Persistent sexual dysfunction after drugs]]
+- [[programs/pds/frt_5750b24d2580|Push the frontier: Persistent sexual dysfunction after drugs]]
 
 <!-- agihome:end -->
 

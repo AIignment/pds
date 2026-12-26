@@ -81,6 +81,8 @@ Find what causes persistent sexual dysfunction after SSRIs, SNRIs, antipsychotic
 - [[programs/pds/frt_fec42be2073b|Push the frontier: Persistent sexual dysfunction after drugs]] `dead` · w60
 - [[programs/pds/frt_3799c06d19c7|Push the frontier: Persistent sexual dysfunction after drugs]] `dead` · w60
 - [[programs/pds/frt_f88d0c39dfe9|Push the frontier: Persistent sexual dysfunction after drugs]] `verified` · w60
+- [[programs/pds/frt_53ed2341801b|Push the frontier: Persistent sexual dysfunction after drugs]] `verified` · w60
+- [[programs/pds/frt_5750b24d2580|Push the frontier: Persistent sexual dysfunction after drugs]] `verified` · w60
 - [[programs/pds/task_4f5bd1c3c01e7632|FAERS antipsychotic sexual signals excluding SSRI/SNRI co-medication]] `dead` · w10
 - [[programs/pds/pds-sertraline-erectile-dysfunction|Sertraline and erectile dysfunction: FAERS signal]] `verified` · w10
 - [[programs/pds/pds-sertraline-libido-decreased|Sertraline and libido decreased: FAERS signal]] `verified` · w10
